@@ -1,0 +1,7 @@
+Decision note — Sehat Family Clinic
+
+I kept this page deliberately lightweight because many patients may open it on an older phone or a slow mobile connection. The site uses plain HTML, CSS and a small amount of vanilla JavaScript, so there is no framework, component library, animation package or third-party script to download. I also avoided web fonts and icon libraries; the system font stack keeps text readable without adding font requests or delaying the first view.
+
+The clinic photograph is stored locally as a WebP image and sized in the markup to help the browser reserve its space. It is preloaded because it appears in the first screen, rather than being lazy-loaded and appearing late. The service menu is real HTML text, not a picture, so patients can read names and fees clearly, zoom the page, and use assistive technology. Category filters only hide non-matching service cards and announce the updated result count.
+
+The layout starts with a single-column phone view and adds wider grids only at larger breakpoints. Navigation and filter controls have large touch areas, visible keyboard focus, and no hover-only information. I left out maps, video, carousels, external fonts and decorative effects because they are not essential to booking an appointment and would add network or processing cost. The listed clinic fees, timings, location and WhatsApp number should be confirmed by the clinic before public launch.
