@@ -64,7 +64,7 @@ button {
   outline-offset: 4px; 
 }
 .site-header {
- background: var(--white); 
+ background-color: var(--white) ; 
  border-bottom: 1px solid var(--border); 
 }
 .navbar { 
@@ -460,4 +460,27 @@ h2 {
   align-items: center;
   justify-content: center; 
   min-height: 48px; 
+}
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 16px;
+  background: #edf5fc;
+  color: #173f68;
+  border: 1px solid #d5e0ea;
+  border-radius: 9px;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  background: #173f68;
+  color: #ffffff;
+  border-color: #173f68;
 }
